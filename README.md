@@ -149,13 +149,21 @@ Cross-platform Android & iOS Application
 # 🤝 Available For
 
 ✅ Full Stack Development
+
 ✅ Flutter Development
+
 ✅ React Native Development
+
 ✅ Node.js APIs
+
 ✅ DevOps
+
 ✅ AWS
+
 ✅ AI Integration
+
 ✅ RAG Applications
+
 ✅ SaaS Development
 
 ---
