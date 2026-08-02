@@ -6,21 +6,6 @@
 
 Building scalable web, mobile, cloud, and AI-powered applications.
 
-<p>
-<a href="https://github.com/mehrabankon">
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" />
-</a>
-
-<a href="https://github.com/mehrabankon?tab=followers">
-<img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Followers&style=flat" />
-</a>
-
-<a href="https://github.com/mehrabankon">
-<img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?affiliations=OWNER&style=flat" />
-</a>
-
-</p>
-
 </div>
 
 ---
@@ -118,24 +103,6 @@ React Native
 - OpenAI Integration
 - Gemini Integration
 - Prompt Engineering
-
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=mehrabankon&theme=tokyonight&no-frame=true&row=1)
 
 ---
 
