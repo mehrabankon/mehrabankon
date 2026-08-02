@@ -7,15 +7,15 @@
 Building scalable web, mobile, cloud, and AI-powered applications.
 
 <p>
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/mehrabankon">
 <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" />
 </a>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME?tab=followers">
+<a href="https://github.com/mehrabankon?tab=followers">
 <img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Followers&style=flat" />
 </a>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/mehrabankon">
 <img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?affiliations=OWNER&style=flat" />
 </a>
 
@@ -115,16 +115,8 @@ React Native
 
 ## AI
 
-- OpenAI API
-- Gemini API
-- LangChain
-- LangGraph
-- MCP
-- RAG
-- Pinecone
-- ChromaDB
-- FAISS
-- Function Calling
+- OpenAI Integration
+- Gemini Integration
 - Prompt Engineering
 
 ---
@@ -141,15 +133,9 @@ React Native
 
 ---
 
-# 📈 Contribution Graph
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night)](https://github.com/YOUR_GITHUB_USERNAME)
-
----
-
 # 🏆 GitHub Trophies
 
-![](https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&row=1)
+![](https://github-profile-trophy.vercel.app/?username=mehrabankon&theme=tokyonight&no-frame=true&row=1)
 
 ---
 
@@ -170,12 +156,6 @@ React Native
 ### 🚀 Full Stack Mobile App
 
 Flutter + Node.js + MongoDB
-
----
-
-### 🤖 AI Assistant
-
-OpenAI + LangChain + RAG + Pinecone
 
 ---
 
@@ -202,36 +182,20 @@ Cross-platform Android & iOS Application
 # 🤝 Available For
 
 ✅ Full Stack Development
-
 ✅ Flutter Development
-
 ✅ React Native Development
-
 ✅ Node.js APIs
-
 ✅ DevOps
-
 ✅ AWS
-
 ✅ AI Integration
-
 ✅ RAG Applications
-
 ✅ SaaS Development
 
 ---
 
 # 📫 Let's Connect
 
-📧 your.email@example.com
-
-🌐 Portfolio
-
-https://YOUR_PORTFOLIO
-
-💼 Upwork
-
-https://YOUR_UPWORK_PROFILE
+📧 mehrabankon.dev@gmail.com
 
 💼 LinkedIn
 
