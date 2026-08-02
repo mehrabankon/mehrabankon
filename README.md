@@ -1,144 +1,90 @@
 <div align="center">
 
-# Hi, I'm Mehrab 👋
+# Mehrab
 
-### Full Stack Developer • Mobile Engineer • DevOps • AI Integration
+**Full Stack Developer • Mobile • DevOps • AI**
 
-Building scalable web, mobile, cloud, and AI-powered applications.
+Building scalable mobile, web, and cloud applications with modern technologies.
 
 </div>
 
 ---
 
-# 💼 About Me
+## 👨‍💻 About Me
 
-I'm a Full Stack Developer who enjoys building modern software from idea to production.
-
-My experience includes mobile application development, backend systems, cloud infrastructure, DevOps automation, and AI integrations.
-
-I focus on writing clean, maintainable code and building products that are scalable, secure, and easy to maintain.
-
-I'm currently available for freelance projects and long-term collaborations through Upwork.
+I'm a Full Stack Developer focused on building reliable software from frontend to cloud deployment. My work includes cross-platform mobile apps, backend APIs, DevOps automation, and AI-powered solutions. I enjoy creating scalable, maintainable applications that solve real business problems.
 
 ---
 
-# 🚀 What I Build
+## ⚡ Core Expertise
 
-- Mobile Applications
-- Full Stack Web Applications
-- REST APIs
-- AI Applications
-- RAG Systems
-- Cloud Infrastructure
-- CI/CD Pipelines
-- Dockerized Applications
-- Kubernetes Deployments
+- Full Stack Development
+- Flutter & React Native
+- Node.js & TypeScript
+- REST API Development
+- MongoDB & PostgreSQL
+- AWS & Docker
+- Kubernetes & CI/CD
+- AI Integration & RAG
 
 ---
 
-# 🛠 Tech Stack
+## 🛠️ Tech Stack
 
-## Mobile
+### Mobile
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,react"/>
-
+<img src="https://skillicons.dev/icons?i=flutter,dart,react" />
 </p>
 
-React Native
+**Flutter • React Native**
 
----
-
-## Backend
+### Backend
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,ts"/>
-
+<img src="https://skillicons.dev/icons?i=nodejs,express,ts" />
 </p>
 
-- REST API
-- Authentication
-- JWT
-- Prisma
-- Mongoose
+**Node.js • Express.js • TypeScript • Prisma • Mongoose**
 
----
-
-## Database
+### Database
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=mongodb,postgresql,redis"/>
-
+<img src="https://skillicons.dev/icons?i=mongodb,postgresql,redis" />
 </p>
 
-- MongoDB
-- PostgreSQL
-- Redis
-- Prisma ORM
-- Mongoose
+**MongoDB • PostgreSQL • Redis**
 
----
-
-## DevOps
+### DevOps
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions,nginx"/>
-
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,githubactions,nginx" />
 </p>
 
-- Docker
-- Kubernetes
-- AWS
-- GitHub Actions
-- Nginx
+**Docker • Kubernetes • AWS • GitHub Actions • Nginx**
 
----
+### AI
 
-## AI
-
-- OpenAI Integration
-- Gemini Integration
+- OpenAI API
+- Gemini API
+- LangChain
+- LangGraph
+- RAG
+- MCP
 - Prompt Engineering
 
 ---
 
-# 🌱 Currently Learning
+## 🚀 Featured Projects
 
-- Advanced AWS Architecture
-- Kubernetes Production Deployments
-- Distributed Systems
-- AI Agents
-- Multi-Agent Systems
-- LangGraph
-- MCP Servers
+- 📱 Cross-Platform Mobile Applications
+- 🌐 Full Stack Web Applications
+- ☁️ Cloud & DevOps Infrastructure
+- 🤖 AI-Powered Applications
 
 ---
 
-# 📂 Featured Projects
-
-### 🚀 Full Stack Mobile App
-
-Flutter + Node.js + MongoDB
-
----
-
-### ☁️ Cloud Deployment
-
-Docker + Kubernetes + AWS
-
----
-
-### 📱 React Native App
-
-Cross-platform Android & iOS Application
-
----
-
-# 📜 Certifications
+## 📜 Certifications
 
 - DevOps and AI on AWS Specialization
 - React Native | Master Cross-Platform App Development
@@ -146,42 +92,27 @@ Cross-platform Android & iOS Application
 
 ---
 
-# 🤝 Available For
+## 🤝 Available For
 
-✅ Full Stack Development
-
-✅ Flutter Development
-
-✅ React Native Development
-
-✅ Node.js APIs
-
-✅ DevOps
-
-✅ AWS
-
-✅ AI Integration
-
-✅ RAG Applications
-
-✅ SaaS Development
+- Full Stack Development
+- Mobile App Development
+- Backend Development
+- Cloud & DevOps
+- AI Integration
+- Long-Term Freelance Projects
 
 ---
 
-# 📫 Let's Connect
+## 📫 Connect
 
-📧 mehrabankon.dev@gmail.com
+📧 **mehrabankon.dev@gmail.com**
 
-💼 LinkedIn
-
-https://linkedin.com/in/YOUR_LINKEDIN
+💼 **LinkedIn:** https://linkedin.com/in/YOUR_LINKEDIN
 
 ---
 
 <div align="center">
 
-### Thanks for visiting my profile!
-
-*"Building software that solves real-world problems."*
+**Building software that delivers real value.**
 
 </div>
